@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+    --color-background: #f7f8fb;    
+    --color-primary: #78d378;
+    --color-primary-light: #f1fbf1;
+    --color-primary-darker: #6ba06b;
+
+    --animate-slide-in: slide-in 0.3s ease-out;
+
+    --breakpoint-3xl: 2000px;
+
+    @keyframes slide-in {
+    0% {
+      opacity: 0;
+      transform: translateX(100%);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}
